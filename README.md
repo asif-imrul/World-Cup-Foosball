@@ -1,2 +1,2 @@
-# World-Cup-Foosball
-HTML Game Created on 2022
+# footballVCup-game
+A footballVCup game written in vanilla javascript using HTML5 canvas by Md Asif Imrul.

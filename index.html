@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+	<meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=viewport-height, target-densitydpi=device-dpi" />
+    <title>Foosball V Cup</title>
+    <script src="js/SAT.js"></script>
+   	<link rel="stylesheet" type="text/css" href="css/style.css" />
+	<link rel="icon" href="img/logo.png">
+	
+</head>
+<body id ="div_register">
+<div id = "container">
+
+    <div id ="introScreen">
+        <div id="title">FoosBall V Cup</div><br><br>
+	<input type="text" name="name" id="manager_name" placeholder="Enter your name"><br>
+        <button id="enter" class='btn-grad' onclick="introdone()">Enter ▷</button>
+        <button id="credit" class='btn-grad' onclick="creditFlash()">Credits</button>
+        <div id="foot">
+		Idea & Development<br><a href="#" target="_blank">Md Asif Imrul</a><br><br>
+		Producer<br><a href="#" target="_blank">Maria Rafique</a><br>
+		Static Image<br><a href="#" target="_blank">Freepik.com</a><br>
+		Music & Soundtrack<br><a href="#" target="_blank">Youtube Audio Library</a>
+	</div>
+    </div>
+
+    <div id ="startScreen">
+        <div id="title1">FoosBall V Cup</div>
+		<br/>
+		<p class='SelectTeam' id='SelectTeam1'> Select your Team:<br/>
+			<select id="select1">
+				<option value="2">Argentina</option>
+				<option value="0">Brazil</option>
+				<option value="1">Belgium</option> 
+				<option value="3">France</option>
+				<option value="4">England</option>
+				<option value="5">Spain</option>
+				<option value="6">Netherlands</option>
+				<option value="7">Portugal</option>
+				<option value="8">Germany</option>
+				<option value="9">Serbia</option>
+				<option value="10">Japan</option>
+				<option value="11">Saudi Arab</option>
+				<option value="12">Uruguay</option>
+				<option value="13">Mexico</option>
+				<option value="14">Switzerland</option>
+				<option value="15">Poland</option>
+				<option value="16">Cameroon</option>
+				<option value="17">Costa Rica</option>
+				<option value="18">South Korea</option>
+				<option value="19">India</option>
+				<option value="20">Bangladesh</option>
+			</select>
+		</p>
+		<p class='SelectTeam' id='SelectTeam2'> Select Opponent Team:<br/>
+			<select id="select2">
+				<option value="0">Brazil</option>
+				<option value="1">Belgium</option> 
+				<option value="2">Argentina</option>
+				<option value="3">France</option>
+				<option value="4">England</option>
+				<option value="5">Spain</option>
+				<option value="6">Netherlands</option>
+				<option value="7">Portugal</option>
+				<option value="8">Germany</option>
+				<option value="9">Serbia</option>
+				<option value="10">Japan</option>
+				<option value="11">Saudi Arab</option>
+				<option value="12">Uruguay</option>
+				<option value="13">Mexico</option>
+				<option value="14">Switzerland</option>
+				<option value="15">Poland</option>
+				<option value="16">Cameroon</option>
+				<option value="17">Costa Rica</option>
+				<option value="18">South Korea</option>
+				<option value="19">India</option>
+				<option value="20">Bangladesh</option>
+			</select>
+		</p>
+        	<button id="play" class='btn-grad' onclick="init()">PLAY ▷</button>
+        	<br>
+        	<img src="img/help.png" height="auto" width="50%" id="help">
+       	 	<br>
+        	<span id ="instructions">(Use left, right and down arrow keys to play)</span>
+    </div>
+
+    <div id ="gameOverScreen">
+        <div id="title2">FoosBall V Cup</div>
+        <button id="playagain" class='btn-grad' onclick="init()">PLAY AGAIN ↺</button>
+        <br>
+        <button id="exit" class='btn-grad' onclick="exit()">Exit ✂</button>
+    </div>
+	
+	<div id ="gameScreen">
+		<div id = "timer">
+			Time Left : 
+			<b id = "countdown">02:00</b>
+		</div>
+
+		<canvas id="myCanvas" width="800" height="1120"></canvas>
+		<div id="score">
+			
+			<b id = "awayfont">
+				<b style="color:#000;" id='awayTeam'></b>  
+				<b id="away">0</b>	
+			</b>
+			<b>  :  </b>
+			<b id = "homefont">
+				<b id="home">0</b>
+				<b style="color:#000;" id='homeTeam'>   </b>
+			</b>
+			<div id = "credits"> Created By <br><a href = "http://instagram.com/asifimrul" target="_blank">@Asifimrul</a></div>
+		</div>
+		
+		<img src="img/left_button.png" height="auto" width="20%" id="left_button" onclick="touchkeyDownHandler('Left')">
+		<img src="img/right_button.png" height="auto" width="20%" id="right_button" onclick="touchkeyDownHandler('Right')">
+		<img src="img/down.png" height="auto" width="20%" id="down_button" onclick="touchkeyDownHandler('Down')">
+	</div>
+    <div id = "status"></div>
+</div>
+</body>
+<script src="js/football.js"></script>
+<script>
+		if (screen.width>screen.height){
+			initiateFuncPC();
+		}
+</script>
+</html>
